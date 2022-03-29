@@ -42,6 +42,3 @@ async def search_memberships(username: str):
 
     return memberships
 ```
-
-## HTML templates
-TODO
