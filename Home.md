@@ -33,4 +33,3 @@ But aiobungie also provides RESTful functionalities, i.e., `RESTClient`. This is
 ## Wiki helpers
 * [iLY](https://www.bungie.net/7/en/User/Profile/254/4207067/iLY)
 * [dandy](https://www.bungie.net/7/en/User/Profile/254/17083264)
-* [Lucass](https://www.bungie.net/7/en/User/Profile/254/25023810)
